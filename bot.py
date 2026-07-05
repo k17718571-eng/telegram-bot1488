@@ -2,7 +2,7 @@ import os
 from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
 from telegram.ext import Application, CommandHandler, CallbackQueryHandler, ContextTypes
 
-TOKEN = os.getenv("8855253118:AAE-C9QH5wnIeX7LpOsSQD8taOFCx4Q_BUk")
+TOKEN = os.getenv("8685214641:AAHSwkuwMPGEK840Jc5PgDdbnyLeD67MnS0")
 
 ITEMS = [
     "🎒 Рюкзак",
